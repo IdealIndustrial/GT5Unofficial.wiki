@@ -5,3 +5,4 @@
 **Описание блоков**
 
 * [Well (колодец)](https://github.com/IdealIndustrial/GT5Unofficial/wiki/%D0%9A%D0%BE%D0%BB%D0%BE%D0%B4%D0%B5%D1%86-(Well))
+* [Input Bus](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Input-Bus)
