@@ -22,9 +22,9 @@ Oil Drilling Rig требует буровые трубы для бурения 
 Повышение тира Energy Hatch'а позволяет увеличить суммарный объём выкаченной жидкости за счёт того, что в Output Hatch будет поставляться больше жидкости, а объём потребления месторождения останется прежним.
 
 ## Таблицы генерации подземных жидкостей по каждому измерению
-Min Amoun - минимальный объём
-Max Amount - максимальный объём
-Decrease Per Operation Amount - actual fluid gained works like (Litre)VeinData/5000.
+Min Amoun - минимальный объём  
+Max Amount - максимальный объём  
+Decrease Per Operation Amount - actual fluid gained works like (Litre)VeinData/5000.  
 Chance - вероятность нахождения.
 
 ### Overworld
