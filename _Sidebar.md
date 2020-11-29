@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/IdealIndustrial/GT5Unofficial/wiki)
+* [Квесты](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Quests)
 
 **Описание блоков**
 
