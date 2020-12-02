@@ -1,6 +1,12 @@
-Primitive Blast Furnace (примитивная доменная печь) - многоблок, позволяющий получить сталь и другие металлы. Получение других металлов неэффективно.
+Primitive Blast Furnace (примитивная доменная печь) - многоблок, позволяющий получить сталь и другие металлы. Получение других металлов неэффективно в сравнении с обычной печью.
+
+### Постройка
+Для постройки требует сам главный блок печи, который называется Bricked Blast Furnace, и 32 Firebricks. Размер 3x3 и по высоте 4 блока. Основание состоит из 9 блоков Firebricks. Центр остальных 3 этажей оставляется пустым. По середине одной из сторон на втором уровне ставится контроллер-блок печи.  Будьте внимательны, Bricked Blast Furnace и Firebricks не ломаются киркой и снимаются только гаечным ключом (Wrench) или электрическим гаечным ключом мода Gregtech.
+
+![примитивная доменная печь](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/bricked-blast-furnace.jpg)
 
 ### Рецепты
+
 | **Формула сырья** | **Сырьё 1** | **Сырьё 2** | **Сырьё 3** | **Формула результата** | **Результат 1** | **Результат 2** | **Результат 3** | **Время, сек** |
 | :---: | :--- | :--- | --- | :---: | --- | --- | --- | :---: |
 | Fe50C | Steel Dust | 2 Charcoal (2x1600) |  | Fe50C | Steel Ingot | 2 Tiny Pile of Dark Ashes |  | 360 |
@@ -41,7 +47,7 @@ Primitive Blast Furnace (примитивная доменная печь) - м�
 |  |  |  |  |  |  |  |  |  |
 | CoAsS | 2 Cobaltite Dust | Coke |  | Co | 2 Cobalt Ingot | Tiny Pile of Ashes |  | 80 |
 | Cu2CH2O5 | 2 Malachite Dust | Coke |  | Cu | 2 Copper Ingot | Tiny Pile of Ashes |  | 80 |
-| Cu3SbS3Fe | 2 Tetrahedrite Dust | Coke |  | Cu | 2 Copper Ingot | Tiny Pile of Ashes | 3 Antimony Nugget | 80 |
+| Cu3SbS3Fe | 2 Tetrahedrite Dust | Coke |  | Cu | 2 Copper Ingot | Tiny Pile of Ashes | 6 Antimony Nugget | 80 |
 | CuFeS2 | 2 Chalcopyrite Dust | Coke | 2 Glass Dust | Cu | 2 Copper Ingot | Tiny Pile of Ashes | 14 Tiny Pile of Ferrolusite Dust | 80 |
 | CuFeS2 | 2 Chalcopyrite Dust | Coke | 2 Sand | Cu | 2 Copper Ingot | Tiny Pile of Ashes | 4 Small Pile of Ferrolusite Dust | 80 |
 | CuFeS2 | 2 Chalcopyrite Dust | Coke | Silicon Dioxide Dust | Cu | 2 Copper Ingot | Tiny Pile of Ashes | 2 Ferrolusite Dust | 80 |
@@ -52,10 +58,12 @@ Primitive Blast Furnace (примитивная доменная печь) - м�
 | FeS2 | 2 Pyrite Dust | Coke |  | Fe | 2 Iron Ingot | Tiny Pile of Ashes |  | 80 |
 | Ni9S8 | 2 Pentlandite Dust | Coke |  | Ni | 2 Nickel Ingot | Tiny Pile of Ashes |  | 80 |
 | NiO | 2 Garnierite Dust | Coke |  | Ni | 2 Nickel Ingot | Tiny Pile of Ashes |  | 80 |
-| Pb3Ag3S2 | 2 Galena Dust | Coke |  | Pb | 2 Lead Ingot | Tiny Pile of Ashes | 3 Silver Nugget | 80 |
+| Pb3Ag3S2 | 2 Galena Dust | Coke |  | Pb | 2 Lead Ingot | Tiny Pile of Ashes | 6 Silver Nugget | 80 |
 | Sb2S3 | 2 Stibnite Dust | Coke |  | Sb | 2 Antimony Ingot | Tiny Pile of Ashes |  | 80 |
 | SnO2 | 2 Cassiterite Dust | Coke |  | Sn | 2 Tin Ingot | Tiny Pile of Ashes |  | 80 |
 | ZnS | 2 Sphalerite Dust | Coke |  | Zn | 2 Zinc Ingot | Tiny Pile of Ashes |  | 80 |
+
+Также вместо угля можно использовать блоки угля, древесного угля или блоки коксового угля. При этом, блоки угля позволяют получать за раз больше металла из большего числа сырьевого порошка (в таблице не представлено) и более увеличенного времени.
 
 Согласно таблице, стальной порошок плавится до слитка в примитивной доменной печи за 2 штуки угля. Железный порошок плавится до стального слитка за 4 угля. Коксовый уголь ускоряет получение стали.
 
