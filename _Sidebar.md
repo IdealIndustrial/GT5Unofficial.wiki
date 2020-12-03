@@ -4,6 +4,7 @@
 * [Квесты](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Quests)
 * [Электричество](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Electricity)
 * [Генерация руд](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Ore-Generation)
+
 **Описание блоков**
 
 * [Well (колодец)](https://github.com/IdealIndustrial/GT5Unofficial/wiki/%D0%9A%D0%BE%D0%BB%D0%BE%D0%B4%D0%B5%D1%86-(Well))
