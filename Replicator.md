@@ -1,6 +1,6 @@
 Replicator (репликатор) - одноблоковая машина, позволяющая копировать предметы. Требует UU-matter и шаблон предмета для копирования, записанный в Data Orb.
 
-UU-matter (материя) - жидкость, которая производится в механизме под названием Mass Fabricator. Шаблон предмета для копирования должен быть предварительно записан в Data Orb в машине, называемой Scanner. Data Orb не расходуется.
+UU-matter (материя) - жидкость, которая производится в механизме под названием [Mass Fabricator](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Mass-Fabricator). Шаблон предмета для копирования должен быть предварительно записан в Data Orb в машине, называемой Scanner. Data Orb не расходуется.
 
 Отсканированный Data Orb ![Data Orb](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/DataOrb.png) кладётся в обведённый слот:
 
