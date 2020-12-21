@@ -15,3 +15,4 @@
 * [Oil Drilling Rig](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Oil-Drilling-Rig)
 * [Mass Fabricator](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Mass-Fabricator)
 * [Replicator](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Replicator)
+* [Large Heat Exchanger](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Large-Heat-Exchanger)
