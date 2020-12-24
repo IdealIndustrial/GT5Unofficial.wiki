@@ -28,71 +28,71 @@
 
 Из-за бага в IC2 отрицательные бонусы не учитываются, и считается, что их нету. Потому огород будет расти одинаково, что на Луне, что в Пустыне, что в холодной тайге, что в океане.
 
-| **Название биома**   | Бонус влажности | Бонус питательности |
-| -------------------- | --------------- | ------------------- |
-| asteroids            | 0               | 0                   |
-| Beach                | 0               | 0                   |
-| Birch Forest         | 5               | 5                   |
-| Birch Forest Hills   | 5               | 5                   |
-| Birch Forest Hills M | 0               | 0                   |
-| Birch Forest M       | 0               | 0                   |
-| Cold Beach           | 0               | 0                   |
-| Cold Taiga           | 5               | 5                   |
-| Cold Taiga Hills     | 5               | 5                   |
-| Cold Taiga M         | 0               | 0                   |
-| Deep Ocean           | 0               | 0                   |
-| Desert               | 0               | 0                   |
-| Desert M             | 2               | 0                   |
-| DesertHills          | 0               | 0                   |
-| Extreme Hills        | 0               | 0                   |
-| Extreme Hills Edge   | 0               | 0                   |
-| Extreme Hills M      | 0               | 0                   |
-| Extreme Hills+       | 5               | 5                   |
-| Extreme Hills+ M     | 0               | 0                   |
-| Flower Forest        | 5               | 5                   |
-| Forest               | 5               | 5                   |
-| ForestHills          | 5               | 5                   |
-| FrozenOcean          | 0               | 0                   |
-| FrozenRiver          | 10              | 2                   |
-| Hell                 | 0               | 0                   |
-| Ice Mountains        | 0               | 0                   |
-| Ice Plains           | 0               | 0                   |
-| Ice Plains Spikes    | 0               | 0                   |
-| Jungle               | 7               | 10                  |
-| Jungle M             | 0               | 0                   |
-| JungleEdge           | 7               | 10                  |
-| JungleEdge M         | 0               | 0                   |
-| JungleHills          | 7               | 10                  |
-| marsFlat             | 0               | 0                   |
-| Mega Spruce Taiga    | 5               | 5                   |
-| Mega Spruce Taiga    | 5               | 5                   |
-| Mega Taiga           | 5               | 5                   |
-| Mega Taiga Hills     | 5               | 5                   |
-| Mesa                 | 0               | 0                   |
-| Mesa (Bryce)         | 2               | 0                   |
-| Mesa Plateau         | 0               | 0                   |
-| Mesa Plateau F       | 0               | 0                   |
-| Mesa Plateau F M     | 5               | 5                   |
-| Mesa Plateau M       | 2               | 0                   |
-| moon                 | 0               | 0                   |
-| MushroomIsland       | 5               | 5                   |
-| MushroomIslandShore  | 5               | 5                   |
-| Ocean                | 0               | 0                   |
-| Plains               | 2               | 0                   |
-| River                | 10              | 2                   |
-| Roofed Forest        | 5               | 5                   |
-| Roofed Forest M      | 0               | 0                   |
-| Savanna              | 2               | 0                   |
-| Savanna M            | 0               | 0                   |
-| Savanna Plateau      | 2               | 0                   |
-| Savanna Plateau M    | 0               | 0                   |
-| Sky                  | 0               | 0                   |
-| space                | 2               | 0                   |
-| Stone Beach          | 0               | 0                   |
-| Storage Cell         | 2               | 0                   |
-| Sunflower Plains     | 2               | 0                   |
-| Swampland            | 10              | 10                  |
-| Swampland M          | 10              | 10                  |
-| Taiga                | 5               | 5                   |
-| Taiga M              | 0               | 0                   |
-| TaigaHills           | 5               | 5                   |
+| **Название биома**   | Бонус влажности | Бонус питательности | **Признаки**                           |
+| -------------------- | :-------------: | :-----------------: | -------------------------------------- |
+| asteroids            | 0               | 0                   | COLD, DRY, SPOOKY, DEAD                |
+| Beach                | 0               | 0                   | BEACH                                  |
+| Birch Forest         | 5               | 5                   | FOREST                                 |
+| Birch Forest Hills   | 5               | 5                   | FOREST, HILLS                          |
+| Birch Forest Hills M | 0               | 0                   | HILLS                                  |
+| Birch Forest M       | 0               | 0                   | HILLS                                  |
+| Cold Beach           | 0               | 0                   | COLD, SNOWY, BEACH                     |
+| Cold Taiga           | 5               | 5                   | COLD, CONIFEROUS, FOREST, SNOWY        |
+| Cold Taiga Hills     | 5               | 5                   | COLD, CONIFEROUS, FOREST, HILLS, SNOWY |
+| Cold Taiga M         | 0               | 0                   | COLD, HILLS, SNOWY                     |
+| Deep Ocean           | 0               | 0                   | OCEAN                                  |
+| Desert               | 0               | 0                   | HOT, DRY, SANDY                        |
+| Desert M             | 2               | 0                   | HOT, DRY, PLAINS, SANDY                |
+| DesertHills          | 0               | 0                   | HOT, DRY, HILLS, SANDY                 |
+| Extreme Hills        | 0               | 0                   | MOUNTAIN, HILLS                        |
+| Extreme Hills Edge   | 0               | 0                   | MOUNTAIN                               |
+| Extreme Hills M      | 0               | 0                   | HILLS                                  |
+| Extreme Hills+       | 5               | 5                   | SPARSE, FOREST, MOUNTAIN               |
+| Extreme Hills+ M     | 0               | 0                   | HILLS                                  |
+| Flower Forest        | 5               | 5                   | FOREST, HILLS                          |
+| Forest               | 5               | 5                   | FOREST                                 |
+| ForestHills          | 5               | 5                   | FOREST, HILLS                          |
+| FrozenOcean          | 0               | 0                   | COLD, OCEAN, SNOWY                     |
+| FrozenRiver          | 10              | 2                   | COLD, RIVER, SNOWY                     |
+| Hell                 | 0               | 0                   | HOT, DRY, NETHER                       |
+| Ice Mountains        | 0               | 0                   | COLD, MOUNTAIN, SNOWY                  |
+| Ice Plains           | 0               | 0                   | COLD, SNOWY, WASTELAND                 |
+| Ice Plains Spikes    | 0               | 0                   | COLD, HILLS, SNOWY                     |
+| Jungle               | 7               | 10                  | HOT, DENSE, WET, JUNGLE                |
+| Jungle M             | 0               | 0                   | HOT, WET, HILLS                        |
+| JungleEdge           | 7               | 10                  | HOT, WET, JUNGLE, FOREST               |
+| JungleEdge M         | 0               | 0                   | HOT, HILLS                             |
+| JungleHills          | 7               | 10                  | HOT, DENSE, WET, JUNGLE, HILLS         |
+| marsFlat             | 0               | 0                   | COLD, DRY, DEAD, SANDY                 |
+| Mega Spruce Taiga    | 5               | 5                   | DENSE, FOREST                          |
+| Mega Spruce Taiga    | 5               | 5                   | DENSE, FOREST                          |
+| Mega Taiga           | 5               | 5                   | COLD, CONIFEROUS, FOREST               |
+| Mega Taiga Hills     | 5               | 5                   | COLD, CONIFEROUS, FOREST, HILLS        |
+| Mesa                 | 0               | 0                   | MESA, SANDY                            |
+| Mesa (Bryce)         | 2               | 0                   | HOT, DRY, PLAINS, SANDY                |
+| Mesa Plateau         | 0               | 0                   | MESA, SANDY                            |
+| Mesa Plateau F       | 0               | 0                   | SPARSE, MESA, SANDY                    |
+| Mesa Plateau F M     | 5               | 5                   | HOT, DRY, FOREST, SANDY                |
+| Mesa Plateau M       | 2               | 0                   | HOT, DRY, PLAINS, SANDY                |
+| moon                 | 0               | 0                   | COLD, DRY, DEAD                        |
+| MushroomIsland       | 5               | 5                   | MUSHROOM                               |
+| MushroomIslandShore  | 5               | 5                   | MUSHROOM, BEACH                        |
+| Ocean                | 0               | 0                   | OCEAN                                  |
+| Plains               | 2               | 0                   | PLAINS                                 |
+| River                | 10              | 2                   | RIVER                                  |
+| Roofed Forest        | 5               | 5                   | DENSE, SPOOKY, FOREST                  |
+| Roofed Forest M      | 0               | 0                   | HILLS                                  |
+| Savanna              | 2               | 0                   | HOT, SPARSE, SAVANNA, PLAINS           |
+| Savanna M            | 0               | 0                   | HOT, SPARSE, DRY, SAVANNA, HILLS       |
+| Savanna Plateau      | 2               | 0                   | HOT, SPARSE, SAVANNA, PLAINS           |
+| Savanna Plateau M    | 0               | 0                   | HOT, SPARSE, DRY, SAVANNA, HILLS       |
+| Sky                  | 0               | 0                   | COLD, DRY, END                         |
+| space                | 2               | 0                   | DRY, PLAINS                            |
+| Stone Beach          | 0               | 0                   | BEACH                                  |
+| Storage Cell         | 2               | 0                   | COLD, PLAINS                           |
+| Sunflower Plains     | 2               | 0                   | PLAINS                                 |
+| Swampland            | 10              | 10                  | WET, SWAMP                             |
+| Swampland M          | 10              | 10                  | WET, SWAMP                             |
+| Taiga                | 5               | 5                   | COLD, CONIFEROUS, FOREST               |
+| Taiga M              | 0               | 0                   | HILLS                                  |
+| TaigaHills           | 5               | 5                   | COLD, CONIFEROUS, FOREST, HILLS        |
