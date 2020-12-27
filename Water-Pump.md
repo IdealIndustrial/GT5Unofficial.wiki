@@ -13,8 +13,8 @@
 | Внутренняя труба | Bronze Fluid Pipe | Bronze Fluid Pipe | Steel Fluid Pipe | Stainless Steel Fluid Pipe | Titanium Fluid Pipe | Tungstensteel Fluid Pipe |
 | Pump Intake | Primitive Pump Intake | Simple Pump Intake | Advanced Pump Intake | Advanced Pump Intake II | Advanced Pump Intake III | Advanced Pump Intake IV |
 | Принимающий Hatch | любой Input Hatch | LV Energy Hatch | MV Energy Hatch | HV Energy Hatch | EV Energy Hatch | IV Energy Hatch |
-| Потребление, еу/т | пар 20 л/т | 4 | 16 | 64 | 256 | 1024 |
-| Закачивает воды, л/с | 62,5 | 500 | 1000 | 2000 | 4000 | 8000 |
+| Потребление, еу/т | пар 10 л/т | 4 | 16 | 64 | 256 | 1024 |
+| Закачивает воды, л/с | 125 | 500 | 1000 | 2000 | 4000 | 8000 |
 | Максимальное число внешних труб | 10 | 14 | 18 | 22 | 26 | 30 |
 | Блоков воды требуется | 128 | 160 | 192 | 224 | 256 | 288 |
 | в радиусе, блоков | 18 | 20 | 24 | 28 | 32 | 36 |
