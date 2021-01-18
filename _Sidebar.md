@@ -12,6 +12,7 @@
 * [Primitive Blast Furnace](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Primitive-Blast-Furnace)
 * [Input Bus](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Input-Bus)
 * [Output Bus](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Output-Bus)
+* [Oil Cracking Unit](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Oil-Cracking-Unit)
 * [Oil Drilling Rig](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Oil-Drilling-Rig)
 * [Mass Fabricator](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Mass-Fabricator)
 * [Replicator](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Replicator)
