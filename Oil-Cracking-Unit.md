@@ -15,6 +15,6 @@
 
 В любом месте обшивки из нержавейки - **Maintenance Hatch**, **Energy hatch**.
 
-В среднем кольце - ещё один **Input Hatch**, но уже для пара или водорода.
+В среднем кольце (в любом его месте) - ещё один **Input Hatch**, но уже для пара или водорода.
 
 ![Oil Cracking Unit](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/oil-cracking-unit.jpg)
