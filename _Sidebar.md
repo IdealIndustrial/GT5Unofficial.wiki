@@ -4,6 +4,7 @@
 * [Квесты](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Quests)
 * [Электричество](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Electricity)
 * [Генерация руд](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Ore-Generation)
+* [Чистая комната](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Clean-Room)
 
 **Механизмы**
 
