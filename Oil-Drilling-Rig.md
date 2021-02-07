@@ -20,6 +20,8 @@ Oil Drilling Rig требует буровые трубы для бурения 
 | --- | :---: | :---: | :---: |
 | Площадь выкачивания | 1 чанк | 3x3 чанка | 6x6 чанков |
 | Минимальный энерготир | MV | HV | EV |
+| Потребление на начальном энерготире, еу/т | 48 | 192 | 768 |
+| Длительность 1 операции выкачивания, т | 80 | 40 | 20 |
 | Frame Box | Steel Frame Box | Titanium Frame Box | Tungstensteel Frame Box |
 | Machine Casing | Solid Steel Machine Casing | Stable Titanium Machine Casing | Robust Tungstensteel Machine Casing |
 | Фото | ![ODR1](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/odr1.jpg) | ![ODR2](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/odr2.jpg) | ![ODR3](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/odr3.jpg) |
