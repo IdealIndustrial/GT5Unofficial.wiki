@@ -83,5 +83,5 @@
 Слева жидкостная труба идёт из Mutagen Producer в Advanced Mutatron
 Справа - все трубы ведут в Genetic Replicator
 
-# [Шпаргалка со списком пчёл и предков](https://docs.google.com/spreadsheets/d/15-fC9TaJSzIuBVK2q2rbpMbLfRivLP5p-zp_aiE183s)
+# [Шпаргалка](https://docs.google.com/spreadsheets/d/15-fC9TaJSzIuBVK2q2rbpMbLfRivLP5p-zp_aiE183s) со списком пчёл и их предков
 Можно распечатать и вычеркивать тех, кого уже получили.
