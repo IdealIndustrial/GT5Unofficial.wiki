@@ -18,4 +18,4 @@
 
 ### Закрываем собирающий кабель (синий на картинке) фасадом, который нам нравится
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/option-small/mc-small-step4.jpg)
+![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/option-small/mc-small-step5.jpg)
