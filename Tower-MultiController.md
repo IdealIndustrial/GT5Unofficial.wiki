@@ -59,9 +59,9 @@
 
 Минимальная занимаемая площадь: 5х5
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-small.jpg)
-
 [Пошаговая инструкция →](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController:-Small)
+
+![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-small.jpg)
 
 # Двойной
 Оптимальный вариант. Несколько магистралей, что позволяет не экономить каналы. Построен по тем же принципам, что и предыдущий - по бокам от него выходят толстые кабели в туннели, а все "архивы" собираются через верх.
