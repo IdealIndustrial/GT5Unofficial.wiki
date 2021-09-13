@@ -81,7 +81,7 @@
 
 ![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-medium.jpg)
 
-# Максимальная башня
+# [Максимальная башня](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController:-Big)
 Для тех, кто не хочет ограничений. Много магистралей и много каналов. Те же принципы, что и раньше.
 
 Преимущества:
@@ -98,5 +98,7 @@
 7x7, 7 в высоту
 
 Минимальная занимаемая площадь: 11х11
+
+[Пошаговая инструкция →](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController:-Big)
 
 ![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-big.jpg)
