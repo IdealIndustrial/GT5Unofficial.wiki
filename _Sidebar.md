@@ -6,6 +6,7 @@
 * [Генерация руд](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Ore-Generation)
 * [Чистая комната](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Clean-Room)
 * [Пчёлы с Gendustry](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Gendustry)
+* [МЕ Мультиконтроллеры](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController)
 
 **Механизмы**
 
