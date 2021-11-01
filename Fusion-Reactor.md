@@ -10,11 +10,11 @@
 | Тир реактора                                            |                     1                      |                     2                      |                     3                      |
 | ------------------------------------------------------- | :----------------------------------------: | :----------------------------------------: | :----------------------------------------: |
 | Материал корпуса                                        |             LuV Machine Casing             |           Fusion Machine Casing            |         Fusion Machine Casing MKII         |
-| Материал сердечника(катушки)                            |         Superconducting Coil Block         |             Fusion Coil Block              |             Fusion Coil Block              |
-| Уровень хэтчей(Input Hatch, Output Hatch, Energy Hatch) |                    LuV                     |                    ZPM                     |                     UV                     |
-| Емкость буфера реактора(см. пояснения ниже)             | 10 000 000 EU за каждый <br />Energy Hatch | 20 000 000 EU за каждый<br /> Energy Hatch | 40 000 000 EU за каждый <br />Energy Hatch |
+| Материал сердечника (катушки)                            |         Superconducting Coil Block         |             Fusion Coil Block              |             Fusion Coil Block              |
+| Уровень хэтчей (Input Hatch, Output Hatch, Energy Hatch) |                    LuV                     |                    ZPM                     |                     UV                     |
+| Емкость буфера реактора (см. пояснения ниже)             | 10 000 000 EU за каждый <br />Energy Hatch | 20 000 000 EU за каждый<br /> Energy Hatch | 40 000 000 EU за каждый <br />Energy Hatch |
 | Максимальная емкость буфера реактора                    |               160 000 000 EU               |               320 000 000 EU               |               640 000 000 EU               |
-| Скорость наполнения буфера реактора(см. пояснения ниже) |   2048 EU/t за каждый запитанный<br />Energy Hatch    |   4096 EU/t за каждый запитанный<br />Energy Hatch    |   8192 EU/t за каждый запитанный<br /> Energy Hatch   |
+| Скорость наполнения буфера реактора (см. пояснения ниже) |   2048 EU/t за каждый запитанный<br />Energy Hatch    |   4096 EU/t за каждый запитанный<br />Energy Hatch    |   8192 EU/t за каждый запитанный<br /> Energy Hatch   |
 
 
 
