@@ -8,10 +8,10 @@
 ## Сборка Water Pump
 Для постройки водяной помпы нужны сам контроллер, внутренняя труба для соединения контроллера с блоком Output Hatch, внешние трубы для закачивания жидкостей, Pump Intake, Input Hatch (для примитивной) или Energy Hatch (для электрической), Output Hatch. Сначала ставится помпа, сверху внутренняя труба, сбоку от трубы - Output Hatch, далее к выходу контроллера ставится внешняя труба и, если нужно, добавляются ещё трубы, чтобы конечная труба оказалась в биоме River, FrozenRiver, Ocean, Deep Ocean или FrozenOcean. Под трубу устанавливается Pump Intake, он должен находиться в воде. Заключительным шагом ставится принимающий Hatch. В процессе закачки внешние трубы не сразу отдают воду, а сначала заполняют свой объём, и только тогда, когда вода дойдёт таким образом до контроллера, вода начнёт появляться в Output Hatch'е.
 
-|   | Primitive Water Pump | Electric Water Pump | Advanced Electric Water Pump | Advanced Electric Water Pump II | Advanced Electric Water Pump III | Advanced Electric Water Pump IV |
+|   | Primitive Water Pump | LV Electric Water Pump | MV Electric Water Pump | HV Electric Water Pump | EV Electric Water Pump | IV Electric Water Pump |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | Внутренняя труба | Bronze Fluid Pipe | Bronze Fluid Pipe | Steel Fluid Pipe | Stainless Steel Fluid Pipe | Titanium Fluid Pipe | Tungstensteel Fluid Pipe |
-| Pump Intake | Primitive Pump Intake | Simple Pump Intake | Advanced Pump Intake | Advanced Pump Intake II | Advanced Pump Intake III | Advanced Pump Intake IV |
+| Pump Intake | Primitive Pump Intake | LV Pump Intake | MV Pump Intake | HV Pump Intake | EV Pump Intake | IV Pump Intake |
 | Принимающий Hatch | любой Input Hatch | LV Energy Hatch | MV Energy Hatch | HV Energy Hatch | EV Energy Hatch | IV Energy Hatch |
 | Длительность цикла, тиков | 160 | 80 | 40 | 20 | 10 | 5 |
 | Потребление, еу/т | пар 8 л/т | 4 | 16 | 64 | 256 | 1024 |
