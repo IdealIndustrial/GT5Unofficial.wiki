@@ -1,4 +1,3 @@
-# Primitive Small Ore Miner
 <img src="https://i.ibb.co/ncqBNXM/Privitivemechsmalloreminer.png" alt="Privitivemechsmalloreminer" border="0" align="left">
 Primitive Small Ore Miner - (Англ. Примитивный Добытчик малых руд) Механизм бронзовой эры предназначен для добычи мелких вкраплений руд при помощи мышечной силы игрока на ранних этапах игры. 
 
