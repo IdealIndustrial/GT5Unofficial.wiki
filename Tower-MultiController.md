@@ -43,7 +43,7 @@
 
 К сожалению, хотя этот способ очень простой - он подойдёт только для самого старта или дополнительной мелкой базы, т.к. не позволяет расширяться. И тут на помощь нам придут башенные мультиконтроллеры. Они простые, понятные, с лёгким доступом к туннелям, возможностью повесить табличку с названием каждой ветки и легко расширяются.
 
-# [Одинарная башня](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController:-Small)
+# [Одинарная башня](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController.-Small)
 Самый простой вариант. Снизу уходит одна магистраль. По бокам от него выходят толстые кабели в туннели, а все "архивы" собираются через верх.
 
 Преимущества:
@@ -59,11 +59,11 @@
 
 Минимальная занимаемая площадь: 5х5
 
-[Пошаговая инструкция →](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController:-Small)
+[Пошаговая инструкция →](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController.-Small)
 
 ![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-small.jpg)
 
-# [Двойная башня](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController:-Medium)
+# [Двойная башня](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController.-Medium)
 Оптимальный вариант. Несколько магистралей, что позволяет не экономить каналы. Построена по тем же принципам, что и предыдущая - по бокам от неё выходят толстые кабели в туннели, а все "архивы" собираются через верх.
 
 Преимущества:
@@ -77,11 +77,11 @@
 
 Минимальная занимаемая площадь: 6х6
 
-[Пошаговая инструкция →](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController:-Medium)
+[Пошаговая инструкция →](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController.-Medium)
 
 ![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-medium.jpg)
 
-# [Максимальная башня](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController:-Big)
+# [Максимальная башня](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController.-Big)
 Для тех, кто не хочет ограничений. Много магистралей и много каналов. Те же принципы, что и раньше.
 
 Преимущества:
@@ -99,6 +99,6 @@
 
 Минимальная занимаемая площадь: 11х11
 
-[Пошаговая инструкция →](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController:-Big)
+[Пошаговая инструкция →](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController.-Big)
 
 ![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-big.jpg)
